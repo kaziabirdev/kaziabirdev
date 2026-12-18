@@ -6,10 +6,10 @@ I build **offline, CPU-first AI software for Windows** — tools that run entire
 
 | Project | What it is |
 | --- | --- |
-| [Mika AI](https://github.com/trndggamers-ship-it/Mika-AI) | An all-in-one local AI suite: chat, image and video generation, and research — 100% on CPU |
-| [LipiVoice Pro](https://github.com/trndggamers-ship-it/lipivoice-pro) | Offline AI transcription for Windows, powered by a CPU-optimized engine |
-| [Mika Tools](https://github.com/trndggamers-ship-it/Mika-Tools) | Free, privacy-focused browser utilities such as a QR code generator and password creator |
-| [Zerixa](https://github.com/trndggamers-ship-it/zerixa) | An offline AI utility suite for Windows |
+| [Mika AI](https://github.com/kaziabirdev/Mika-AI) | An all-in-one local AI suite: chat, image and video generation, and research — 100% on CPU |
+| [LipiVoice Pro](https://github.com/kaziabirdev/lipivoice-pro) | Offline AI transcription for Windows, powered by a CPU-optimized engine |
+| [Mika Tools](https://github.com/kaziabirdev/Mika-Tools) | Free, privacy-focused browser utilities such as a QR code generator and password creator |
+| [Zerixa](https://github.com/kaziabirdev/zerixa) | An offline AI utility suite for Windows |
 
 ## Principles
 
